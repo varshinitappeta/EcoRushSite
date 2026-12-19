@@ -1,0 +1,368 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EcoRush | Student Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            <span class="logo-icon">🌱</span>
+            <span>EcoRush</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="index.html" class="active">Dashboard</a>
+            <a href="challenges.html">Challenges</a>
+            <a href="leaderboard.html">Leaderboard</a>
+            <a href="profile.html">Profile</a>
+        </nav>
+
+        <div class="nav-profile">
+            <span class="nav-xp">⚡ 1,240 XP</span>
+            <a href="profile.html" class="avatar">YR</a>
+        </div>
+
+    </header>
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <main class="dashboard">
+
+        <!-- ================= WELCOME ================= -->
+
+        <section class="welcome-section">
+
+            <div class="welcome-text">
+                <p class="eyebrow">🌍 MAKE AN IMPACT</p>
+
+                <h1>
+                    Hey, Rusher!<br>
+                    Ready to <span>EcoRush?</span>
+                </h1>
+
+                <p class="welcome-description">
+                    Complete real-world eco challenges, earn XP,
+                    unlock badges and climb the leaderboard.
+                </p>
+
+                <a href="challenges.html" class="primary-button">
+                    EXPLORE CHALLENGES →
+                </a>
+            </div>
+
+            <div class="welcome-art">
+                <div class="earth-card">
+                    <div class="earth">🌍</div>
+                    <div class="earth-text">
+                        <strong>YOUR IMPACT</strong>
+                        <span>KEEP GOING!</span>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- ================= STATS ================= -->
+
+        <section class="stats-grid">
+
+            <div class="stat-card green">
+                <div class="stat-icon">⚡</div>
+
+                <div>
+                    <p>TOTAL XP</p>
+                    <h2>1,240</h2>
+                </div>
+            </div>
+
+
+            <div class="stat-card yellow">
+                <div class="stat-icon">🔥</div>
+
+                <div>
+                    <p>CURRENT STREAK</p>
+                    <h2>7 DAYS</h2>
+                </div>
+            </div>
+
+
+            <div class="stat-card blue">
+                <div class="stat-icon">🏆</div>
+
+                <div>
+                    <p>LEADERBOARD</p>
+                    <h2>#12</h2>
+                </div>
+            </div>
+
+
+            <div class="stat-card pink">
+                <div class="stat-icon">🌱</div>
+
+                <div>
+                    <p>CHALLENGES</p>
+                    <h2>18</h2>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- ================= LEVEL ================= -->
+
+        <section class="level-card">
+
+            <div class="level-info">
+
+                <div class="level-title">
+                    <span class="level-badge">LEVEL 5</span>
+
+                    <div>
+                        <h2>Eco Explorer</h2>
+                        <p>Keep completing challenges to reach Level 6.</p>
+                    </div>
+                </div>
+
+                <div class="level-xp">
+                    <strong>1,240 / 1,500 XP</strong>
+                    <span>260 XP to go</span>
+                </div>
+
+            </div>
+
+            <div class="xp-bar">
+                <div class="xp-progress"></div>
+            </div>
+
+        </section>
+
+
+        <!-- ================= CONTENT GRID ================= -->
+
+        <section class="content-grid">
+
+
+            <!-- ===== DAILY CHALLENGE ===== -->
+
+            <div class="section-block">
+
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">TODAY'S PICK</p>
+                        <h2>Daily Challenge</h2>
+                    </div>
+
+                    <a href="challenges.html">VIEW ALL →</a>
+                </div>
+
+
+                <article class="challenge-card">
+
+                    <div class="challenge-image">
+                        🚲
+                    </div>
+
+                    <div class="challenge-content">
+
+                        <div class="challenge-tags">
+                            <span>TRANSPORT</span>
+                            <span class="xp-tag">+100 XP</span>
+                        </div>
+
+                        <h3>Choose Green Transport</h3>
+
+                        <p>
+                            Walk, cycle or use public transport
+                            instead of a private vehicle today.
+                        </p>
+
+                        <div class="challenge-footer">
+
+                            <span>⏱ 1 DAY</span>
+
+                            <a
+                                href="challenge.html?id=green-transport"
+                                class="small-button">
+                                START CHALLENGE
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+
+            <!-- ===== PROGRESS ===== -->
+
+            <div class="section-block">
+
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">YOUR PROGRESS</p>
+                        <h2>Recent Activity</h2>
+                    </div>
+                </div>
+
+
+                <div class="activity-card">
+
+                    <div class="activity-item">
+                        <div class="activity-icon">♻️</div>
+
+                        <div class="activity-info">
+                            <strong>Plastic-Free Day</strong>
+                            <span>Challenge completed</span>
+                        </div>
+
+                        <strong class="activity-xp">+80 XP</strong>
+                    </div>
+
+
+                    <div class="activity-item">
+                        <div class="activity-icon">💧</div>
+
+                        <div class="activity-info">
+                            <strong>Save Water</strong>
+                            <span>Challenge completed</span>
+                        </div>
+
+                        <strong class="activity-xp">+60 XP</strong>
+                    </div>
+
+
+                    <div class="activity-item">
+                        <div class="activity-icon">🌳</div>
+
+                        <div class="activity-info">
+                            <strong>Plant a Tree</strong>
+                            <span>Challenge completed</span>
+                        </div>
+
+                        <strong class="activity-xp">+120 XP</strong>
+                    </div>
+
+
+                    <div class="activity-item">
+                        <div class="activity-icon">⚡</div>
+
+                        <div class="activity-info">
+                            <strong>Energy Saver</strong>
+                            <span>Challenge completed</span>
+                        </div>
+
+                        <strong class="activity-xp">+70 XP</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= BADGES ================= -->
+
+        <section class="badges-section">
+
+            <div class="section-heading">
+
+                <div>
+                    <p class="eyebrow">ACHIEVEMENTS</p>
+                    <h2>Your Badges</h2>
+                </div>
+
+                <a href="profile.html">VIEW PROFILE →</a>
+
+            </div>
+
+
+            <div class="badges-grid">
+
+                <div class="badge-card">
+                    <div class="badge-icon">🌱</div>
+                    <strong>First Step</strong>
+                    <span>Completed your first challenge</span>
+                </div>
+
+                <div class="badge-card">
+                    <div class="badge-icon">♻️</div>
+                    <strong>Recycler</strong>
+                    <span>Completed 5 recycling challenges</span>
+                </div>
+
+                <div class="badge-card">
+                    <div class="badge-icon">🔥</div>
+                    <strong>7 Day Streak</strong>
+                    <span>Stayed active for 7 days</span>
+                </div>
+
+                <div class="badge-card locked">
+                    <div class="badge-icon">🌳</div>
+                    <strong>Green Guardian</strong>
+                    <span>Complete 25 challenges</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= MOTIVATION ================= -->
+
+        <section class="motivation-card">
+
+            <div class="motivation-icon">🌎</div>
+
+            <div>
+                <p class="eyebrow">ECO FACT</p>
+
+                <h2>
+                    Small actions become big changes.
+                </h2>
+
+                <p>
+                    Every challenge you complete is one more step
+                    toward a cleaner and more sustainable future.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div>
+            <strong>🌱 EcoRush</strong>
+            <p>Learn. Act. Impact.</p>
+        </div>
+
+        <p>© 2026 EcoRush</p>
+
+    </footer>
+
+
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+</html>

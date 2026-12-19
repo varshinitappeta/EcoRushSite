@@ -1,0 +1,707 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EcoRush | Challenges</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            <span class="logo-icon">🌱</span>
+            <span>EcoRush</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="index.html">Dashboard</a>
+            <a href="challenges.html" class="active">Challenges</a>
+            <a href="leaderboard.html">Leaderboard</a>
+            <a href="profile.html">Profile</a>
+        </nav>
+
+        <div class="nav-profile">
+            <span class="nav-xp">⚡ 1,240 XP</span>
+            <a href="profile.html" class="avatar">YR</a>
+        </div>
+
+    </header>
+
+
+    <!-- ================= MAIN ================= -->
+
+    <main class="challenges-page">
+
+        <!-- ================= HERO ================= -->
+
+        <section class="challenge-hero">
+
+            <div class="challenge-hero-content">
+
+                <p class="eyebrow">🌍 TAKE ACTION</p>
+
+                <h1>
+                    Choose a Challenge.<br>
+                    <span>Make an Impact.</span>
+                </h1>
+
+                <p>
+                    Complete simple real-world activities,
+                    earn XP and build sustainable habits.
+                </p>
+
+            </div>
+
+
+            <div class="challenge-hero-art">
+                <div class="hero-emoji">🌱</div>
+
+                <div class="hero-sticker sticker-one">
+                    +100 XP
+                </div>
+
+                <div class="hero-sticker sticker-two">
+                    DO GOOD!
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- ================= FILTERS ================= -->
+
+        <section class="challenge-controls">
+
+            <div class="search-box">
+
+                <span>🔍</span>
+
+                <input
+                    type="text"
+                    id="challengeSearch"
+                    placeholder="Search challenges..."
+                >
+
+            </div>
+
+
+            <div class="category-filters">
+
+                <button
+                    class="filter-button active"
+                    data-category="all">
+                    ALL
+                </button>
+
+                <button
+                    class="filter-button"
+                    data-category="waste">
+                    ♻️ WASTE
+                </button>
+
+                <button
+                    class="filter-button"
+                    data-category="energy">
+                    ⚡ ENERGY
+                </button>
+
+                <button
+                    class="filter-button"
+                    data-category="water">
+                    💧 WATER
+                </button>
+
+                <button
+                    class="filter-button"
+                    data-category="transport">
+                    🚲 TRANSPORT
+                </button>
+
+                <button
+                    class="filter-button"
+                    data-category="nature">
+                    🌳 NATURE
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CHALLENGE COUNT ================= -->
+
+        <section class="challenge-heading">
+
+            <div>
+                <p class="eyebrow">AVAILABLE NOW</p>
+                <h2>Eco Challenges</h2>
+            </div>
+
+            <span id="challengeCount">
+                12 CHALLENGES
+            </span>
+
+        </section>
+
+
+        <!-- ================= CHALLENGES ================= -->
+
+        <section class="challenges-grid" id="challengesGrid">
+
+
+            <!-- ===== CHALLENGE 1 ===== -->
+
+            <article
+                class="challenge-item"
+                data-category="transport"
+                data-name="Green Transport">
+
+                <div class="challenge-card-top transport-bg">
+                    <span class="challenge-number">01</span>
+                    <span class="challenge-icon">🚲</span>
+                </div>
+
+                <div class="challenge-card-body">
+
+                    <div class="challenge-meta">
+                        <span>TRANSPORT</span>
+                        <strong>+100 XP</strong>
+                    </div>
+
+                    <h3>Choose Green Transport</h3>
+
+                    <p>
+                        Walk, cycle or use public transport
+                        instead of a private vehicle.
+                    </p>
+
+                    <div class="challenge-details">
+                        <span>⏱ 1 DAY</span>
+                        <span>🌱 EASY</span>
+                    </div>
+
+                    <a
+                        href="challenge.html?id=green-transport"
+                        class="challenge-button">
+                        VIEW CHALLENGE →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- ===== CHALLENGE 2 ===== -->
+
+            <article
+                class="challenge-item"
+                data-category="waste"
+                data-name="Plastic Free Day">
+
+                <div class="challenge-card-top waste-bg">
+                    <span class="challenge-number">02</span>
+                    <span class="challenge-icon">♻️</span>
+                </div>
+
+                <div class="challenge-card-body">
+
+                    <div class="challenge-meta">
+                        <span>WASTE</span>
+                        <strong>+80 XP</strong>
+                    </div>
+
+                    <h3>Plastic-Free Day</h3>
+
+                    <p>
+                        Avoid single-use plastic products
+                        for an entire day.
+                    </p>
+
+                    <div class="challenge-details">
+                        <span>⏱ 1 DAY</span>
+                        <span>🌱 EASY</span>
+                    </div>
+
+                    <a
+                        href="challenge.html?id=plastic-free"
+                        class="challenge-button">
+                        VIEW CHALLENGE →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- ===== CHALLENGE 3 ===== -->
+
+            <article
+                class="challenge-item"
+                data-category="water"
+                data-name="Save Water">
+
+                <div class="challenge-card-top water-bg">
+                    <span class="challenge-number">03</span>
+                    <span class="challenge-icon">💧</span>
+                </div>
+
+                <div class="challenge-card-body">
+
+                    <div class="challenge-meta">
+                        <span>WATER</span>
+                        <strong>+60 XP</strong>
+                    </div>
+
+                    <h3>Save Water</h3>
+
+                    <p>
+                        Reduce unnecessary water usage
+                        throughout your day.
+                    </p>
+
+                    <div class="challenge-details">
+                        <span>⏱ 1 DAY</span>
+                        <span>🌱 EASY</span>
+                    </div>
+
+                    <a
+                        href="challenge.html?id=save-water"
+                        class="challenge-button">
+                        VIEW CHALLENGE →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- ===== CHALLENGE 4 ===== -->
+
+            <article
+                class="challenge-item"
+                data-category="energy"
+                data-name="Energy Saver">
+
+                <div class="challenge-card-top energy-bg">
+                    <span class="challenge-number">04</span>
+                    <span class="challenge-icon">⚡</span>
+                </div>
+
+                <div class="challenge-card-body">
+
+                    <div class="challenge-meta">
+                        <span>ENERGY</span>
+                        <strong>+70 XP</strong>
+                    </div>
+
+                    <h3>Energy Saver</h3>
+
+                    <p>
+                        Switch off lights, fans and devices
+                        when they are not needed.
+                    </p>
+
+                    <div class="challenge-details">
+                        <span>⏱ 1 DAY</span>
+                        <span>🌱 EASY</span>
+                    </div>
+
+                    <a
+                        href="challenge.html?id=energy-saver"
+                        class="challenge-button">
+                        VIEW CHALLENGE →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- ===== CHALLENGE 5 ===== -->
+
+            <article
+                class="challenge-item"
+                data-category="nature"
+                data-name="Plant a Tree">
+
+                <div class="challenge-card-top nature-bg">
+                    <span class="challenge-number">05</span>
+                    <span class="challenge-icon">🌳</span>
+                </div>
+
+                <div class="challenge-card-body">
+
+                    <div class="challenge-meta">
+                        <span>NATURE</span>
+                        <strong>+120 XP</strong>
+                    </div>
+
+                    <h3>Plant a Tree</h3>
+
+                    <p>
+                        Plant or care for a tree or
+                        another local plant.
+                    </p>
+
+                    <div class="challenge-details">
+                        <span>⏱ 7 DAYS</span>
+                        <span>🌱 MEDIUM</span>
+                    </div>
+
+                    <a
+                        href="challenge.html?id=plant-tree"
+                        class="challenge-button">
+                        VIEW CHALLENGE →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- ===== CHALLENGE 6 ===== -->
+
+            <article
+                class="challenge-item"
+                data-category="waste"
+                data-name="Recycle Right">
+
+                <div class="challenge-card-top recycle-bg">
+                    <span class="challenge-number">06</span>
+                    <span class="challenge-icon">🗑️</span>
+                </div>
+
+                <div class="challenge-card-body">
+
+                    <div class="challenge-meta">
+                        <span>WASTE</span>
+                        <strong>+90 XP</strong>
+                    </div>
+
+                    <h3>Recycle Right</h3>
+
+                    <p>
+                        Separate recyclable materials and
+                        dispose of them correctly.
+                    </p>
+
+                    <div class="challenge-details">
+                        <span>⏱ 1 DAY</span>
+                        <span>🌱 EASY</span>
+                    </div>
+
+                    <a
+                        href="challenge.html?id=recycle-right"
+                        class="challenge-button">
+                        VIEW CHALLENGE →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- ===== CHALLENGE 7 ===== -->
+
+            <article
+                class="challenge-item"
+                data-category="energy"
+                data-name="Switch Off">
+
+                <div class="challenge-card-top power-bg">
+                    <span class="challenge-number">07</span>
+                    <span class="challenge-icon">🔌</span>
+                </div>
+
+                <div class="challenge-card-body">
+
+                    <div class="challenge-meta">
+                        <span>ENERGY</span>
+                        <strong>+50 XP</strong>
+                    </div>
+
+                    <h3>Switch It Off</h3>
+
+                    <p>
+                        Unplug devices and chargers that
+                        are not currently being used.
+                    </p>
+
+                    <div class="challenge-details">
+                        <span>⏱ 1 DAY</span>
+                        <span>🌱 EASY</span>
+                    </div>
+
+                    <a
+                        href="challenge.html?id=switch-off"
+                        class="challenge-button">
+                        VIEW CHALLENGE →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- ===== CHALLENGE 8 ===== -->
+
+            <article
+                class="challenge-item"
+                data-category="water"
+                data-name="Shorter Shower">
+
+                <div class="challenge-card-top shower-bg">
+                    <span class="challenge-number">08</span>
+                    <span class="challenge-icon">🚿</span>
+                </div>
+
+                <div class="challenge-card-body">
+
+                    <div class="challenge-meta">
+                        <span>WATER</span>
+                        <strong>+50 XP</strong>
+                    </div>
+
+                    <h3>Shorter Shower</h3>
+
+                    <p>
+                        Reduce your shower time and
+                        save water today.
+                    </p>
+
+                    <div class="challenge-details">
+                        <span>⏱ 1 DAY</span>
+                        <span>🌱 EASY</span>
+                    </div>
+
+                    <a
+                        href="challenge.html?id=shorter-shower"
+                        class="challenge-button">
+                        VIEW CHALLENGE →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- ===== CHALLENGE 9 ===== -->
+
+            <article
+                class="challenge-item"
+                data-category="transport"
+                data-name="Walk Short Trips">
+
+                <div class="challenge-card-top walk-bg">
+                    <span class="challenge-number">09</span>
+                    <span class="challenge-icon">🚶</span>
+                </div>
+
+                <div class="challenge-card-body">
+
+                    <div class="challenge-meta">
+                        <span>TRANSPORT</span>
+                        <strong>+70 XP</strong>
+                    </div>
+
+                    <h3>Walk Short Trips</h3>
+
+                    <p>
+                        Choose walking for a short journey
+                        instead of using a vehicle.
+                    </p>
+
+                    <div class="challenge-details">
+                        <span>⏱ 1 DAY</span>
+                        <span>🌱 EASY</span>
+                    </div>
+
+                    <a
+                        href="challenge.html?id=walk-short-trips"
+                        class="challenge-button">
+                        VIEW CHALLENGE →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- ===== CHALLENGE 10 ===== -->
+
+            <article
+                class="challenge-item"
+                data-category="nature"
+                data-name="Clean Green Space">
+
+                <div class="challenge-card-top clean-bg">
+                    <span class="challenge-number">10</span>
+                    <span class="challenge-icon">🌿</span>
+                </div>
+
+                <div class="challenge-card-body">
+
+                    <div class="challenge-meta">
+                        <span>NATURE</span>
+                        <strong>+100 XP</strong>
+                    </div>
+
+                    <h3>Clean a Green Space</h3>
+
+                    <p>
+                        Help clean litter from a nearby
+                        park or public green space.
+                    </p>
+
+                    <div class="challenge-details">
+                        <span>⏱ 1 DAY</span>
+                        <span>🌱 MEDIUM</span>
+                    </div>
+
+                    <a
+                        href="challenge.html?id=clean-green-space"
+                        class="challenge-button">
+                        VIEW CHALLENGE →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- ===== CHALLENGE 11 ===== -->
+
+            <article
+                class="challenge-item"
+                data-category="waste"
+                data-name="Reuse Something">
+
+                <div class="challenge-card-top reuse-bg">
+                    <span class="challenge-number">11</span>
+                    <span class="challenge-icon">🔄</span>
+                </div>
+
+                <div class="challenge-card-body">
+
+                    <div class="challenge-meta">
+                        <span>WASTE</span>
+                        <strong>+60 XP</strong>
+                    </div>
+
+                    <h3>Reuse Something</h3>
+
+                    <p>
+                        Give an old item a second life instead
+                        of throwing it away.
+                    </p>
+
+                    <div class="challenge-details">
+                        <span>⏱ 1 DAY</span>
+                        <span>🌱 EASY</span>
+                    </div>
+
+                    <a
+                        href="challenge.html?id=reuse-something"
+                        class="challenge-button">
+                        VIEW CHALLENGE →
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- ===== CHALLENGE 12 ===== -->
+
+            <article
+                class="challenge-item"
+                data-category="nature"
+                data-name="Nature Walk">
+
+                <div class="challenge-card-top naturewalk-bg">
+                    <span class="challenge-number">12</span>
+                    <span class="challenge-icon">🥾</span>
+                </div>
+
+                <div class="challenge-card-body">
+
+                    <div class="challenge-meta">
+                        <span>NATURE</span>
+                        <strong>+80 XP</strong>
+                    </div>
+
+                    <h3>Nature Walk</h3>
+
+                    <p>
+                        Spend some time outdoors and
+                        observe the natural environment around you.
+                    </p>
+
+                    <div class="challenge-details">
+                        <span>⏱ 1 DAY</span>
+                        <span>🌱 EASY</span>
+                    </div>
+
+                    <a
+                        href="challenge.html?id=nature-walk"
+                        class="challenge-button">
+                        VIEW CHALLENGE →
+                    </a>
+
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <!-- ================= NO RESULTS ================= -->
+
+        <div
+            id="noChallenges"
+            class="no-results"
+            style="display: none;">
+
+            <div>🌱</div>
+
+            <h3>No challenges found</h3>
+
+            <p>
+                Try another category or search for something else.
+            </p>
+
+        </div>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div>
+            <strong>🌱 EcoRush</strong>
+            <p>Learn. Act. Impact.</p>
+        </div>
+
+        <p>© 2026 EcoRush</p>
+
+    </footer>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+</html>
+```
